@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dipti Parmar | Professional Portfolio</title>
+<meta name="description" content="Dipti Parmar — MCA student and BCA graduate, aspiring web developer.">
+<style>
+:root{--ink:#30242b;--muted:#786a72;--plum:#673b50;--rose:#b77b91;--blush:#f7edf1;--paper:#fffdfc;--line:#eadde3;--sage:#e8eee8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 "Segoe UI",Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 42px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:#fffdfcf2;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Georgia,serif;font-size:1.35rem;font-weight:700;letter-spacing:.01em}.links{display:flex;gap:26px;color:var(--muted);font-size:.91rem}.links a:hover{color:var(--plum)}
+.hero{padding:86px 0 80px;background:linear-gradient(115deg,#f8eef2 0%,#fffaf9 58%,#f2e6ec 100%);border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:64px;align-items:center}.eyebrow{font-size:.79rem;letter-spacing:.16em;text-transform:uppercase;color:var(--plum);font-weight:800}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(3rem,6vw,5.3rem);line-height:1.03;letter-spacing:-.045em;margin:20px 0 22px;font-weight:500}h1 span{color:var(--plum);font-style:italic}
+.lead{font-size:1.08rem;color:var(--muted);max-width:630px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border:1px solid var(--plum);border-radius:3px;font-weight:700;font-size:.9rem}.btn.primary{background:var(--plum);color:white}.btn:hover{opacity:.88}
+.profile{background:#fffdfc;border:1px solid var(--line);padding:30px;box-shadow:0 22px 55px #673b5012}.monogram{width:82px;height:82px;border-radius:50%;background:var(--blush);color:var(--plum);display:grid;place-items:center;font-family:Georgia,serif;font-size:2rem;border:1px solid #ead5df}.profile h2{font-family:Georgia,serif;font-weight:500;font-size:1.65rem;margin:19px 0 2px}.profile p{color:var(--muted);margin:0}.rule{height:1px;background:var(--line);margin:22px 0}.profile-meta{display:grid;gap:8px;font-size:.9rem}.profile-meta strong{color:var(--plum);font-weight:700}
+section{padding:76px 0}.section-label{color:var(--rose);font-size:.78rem;letter-spacing:.17em;text-transform:uppercase;font-weight:850}.section-title{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(2.1rem,4vw,3rem);line-height:1.15;margin:10px 0 15px;letter-spacing:-.03em}.section-intro{color:var(--muted);max-width:760px;margin:0 0 30px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{border:1px solid var(--line);background:white;padding:25px}.card h3{font-family:Georgia,serif;font-size:1.3rem;font-weight:500;margin:13px 0 8px}.card p{color:var(--muted);margin:0}.number{font-family:Georgia,serif;font-size:1.4rem;color:var(--rose)}
+.skills{background:var(--sage)}.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.skillbox{background:#fff;border:1px solid #dce5dc;padding:23px}.skillbox h3{font-size:1rem;margin:0 0 14px}.pills{display:flex;flex-wrap:wrap;gap:8px}.pill{background:#f8f1f4;border:1px solid #eadde3;padding:6px 10px;font-size:.86rem;color:var(--plum)}
+.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.project{border:1px solid var(--line);padding:28px;background:#fff}.project-type{font-size:.77rem;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);font-weight:800}.project h3{font-family:Georgia,serif;font-weight:500;font-size:1.55rem;margin:10px 0}.project p,.project li{color:var(--muted)}.project ul{padding-left:20px;margin:14px 0}.project li{margin:5px 0}
+.education{background:var(--blush)}.timeline{display:grid;grid-template-columns:1fr 1fr;gap:17px}.entry{background:#fff;padding:24px;border:1px solid var(--line)}.entry .date{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--rose);font-weight:800}.entry h3{font-family:Georgia,serif;font-size:1.25rem;font-weight:500;margin:8px 0}.entry p{color:var(--muted);margin:0}
+.roles{display:flex;flex-wrap:wrap;gap:10px}.role{padding:10px 14px;border:1px solid var(--line);background:white;color:var(--plum);font-size:.92rem}
+.contact{background:var(--plum);color:#fff;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact .section-label{color:#e8c7d4}.contact .section-title{margin-top:8px}.contact p{color:#f0dfe6}.contact .btn{background:#fff;color:var(--plum);border-color:#fff;white-space:nowrap}
+footer{padding:25px 0;color:var(--muted);font-size:.87rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.hero-grid,.project-grid,.timeline{grid-template-columns:1fr}.cards,.skill-grid{grid-template-columns:1fr 1fr}.hero-grid{gap:34px}.profile{max-width:500px}.contact{align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){.wrap{width:calc(100% - 30px)}.links{gap:13px;font-size:.82rem}.links a:nth-child(2){display:none}.hero{padding:58px 0}.cards,.skill-grid{grid-template-columns:1fr}section{padding:56px 0}.contact{padding:28px}.profile{padding:24px}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#top">Dipti Parmar</a><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-grid"><div>
+<div class="eyebrow">MCA Student · Aspiring Developer</div>
+<h1>Dipti Parmar<br><span>Web Developer</span></h1>
+<p class="lead">BCA graduate and current MCA student with academic project experience in web development and practical exposure to PHP and MySQL through an internship. Motivated to learn, contribute, and grow in a professional development team.</p>
+<div class="actions"><a class="btn primary" href="#projects">View my projects</a><a class="btn" href="#contact">Contact me</a></div>
+</div><aside class="profile"><div class="monogram">DP</div><h2>Dipti Parmar</h2><p>Junior Web / PHP Developer</p><div class="rule"></div><div class="profile-meta"><div><strong>Education</strong> · MCA, Semester 2</div><div><strong>Location</strong> · Jetpur, Gujarat</div><div><strong>Focus</strong> · PHP, MySQL & Web Development</div></div></aside></div></section>
+<section id="about"><div class="wrap"><div class="section-label">About me</div><h2 class="section-title">A thoughtful learner with a passion for building</h2><p class="section-intro">I completed my Bachelor of Computer Applications with First Distinction and am currently pursuing my Master of Computer Applications. My academic work has introduced me to web interfaces, databases, and application development. I am seeking an entry-level opportunity where I can contribute with care, learn from experienced teammates, and strengthen my practical skills.</p>
+<div class="cards"><article class="card"><div class="number">01</div><h3>Academic foundation</h3><p>BCA graduate with 79.94% and First Distinction; currently pursuing MCA Semester 2.</p></article><article class="card"><div class="number">02</div><h3>Practical exposure</h3><p>Completed a 15-day offline PHP & MySQL internship at Westpark International.</p></article><article class="card"><div class="number">03</div><h3>Career direction</h3><p>Interested in PHP development, frontend development, and junior software roles.</p></article></div></div></section>
+<section id="skills" class="skills"><div class="wrap"><div class="section-label">Technical skills</div><h2 class="section-title">Tools and technologies</h2><p class="section-intro">Technologies listed in my CV and explored through coursework and projects.</p><div class="skill-grid">
+<div class="skillbox"><h3>Programming languages</h3><div class="pills"><span class="pill">PHP</span><span class="pill">Java</span><span class="pill">Python</span><span class="pill">C#</span><span class="pill">Kotlin</span></div></div>
+<div class="skillbox"><h3>Web technologies</h3><div class="pills"><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">ASP.NET</span></div></div>
+<div class="skillbox"><h3>Databases</h3><div class="pills"><span class="pill">MySQL</span><span class="pill">MongoDB</span></div></div>
+</div></div></section>
+<section id="projects"><div class="wrap"><div class="section-label">Academic work</div><h2 class="section-title">Projects from my BCA</h2><p class="section-intro">A selection of academic projects that introduced me to building useful web experiences.</p><div class="project-grid">
+<article class="project"><div class="project-type">BCA · Semester 5</div><h3>Women’s Trending Wear</h3><p>A women’s clothing e-commerce website created to let visitors browse clothing products through a web-based interface.</p><ul><li>Developed a website concept for women’s fashion shopping.</li><li>Created an interface for browsing clothing products.</li></ul><div class="pills"><span class="pill">E-commerce</span><span class="pill">Web Interface</span></div></article>
+<article class="project"><div class="project-type">BCA · Semester 6</div><h3>Blog Website</h3><p>A blog platform with user account creation and blog publishing features, including a homepage displaying posts shared by different users.</p><ul><li>Implemented account creation and blog publishing features.</li><li>Designed a homepage to display posts from multiple users.</li></ul><div class="pills"><span class="pill">User Accounts</span><span class="pill">Blog Publishing</span></div></article>
+</div></div></section>
+<section class="education"><div class="wrap"><div class="section-label">Education & experience</div><h2 class="section-title">My learning journey</h2><div class="timeline">
+<article class="entry"><div class="date">Currently pursuing · Semester 2</div><h3>Master of Computer Applications</h3><p>Noble University, Junagadh</p></article>
+<article class="entry"><div class="date">2023–2026</div><h3>Bachelor of Computer Applications</h3><p>P. S. Hirpara Mahila College, Jetpur · Saurashtra University<br>79.94% · First Distinction</p></article>
+<article class="entry"><div class="date">15-day offline internship</div><h3>PHP & MySQL Intern</h3><p>Westpark International · Practical exposure to web development</p></article>
+<article class="entry"><div class="date">2021–2022</div><h3>Higher Secondary · Commerce</h3><p>Chanakya Academy · 93%</p></article>
+</div></div></section>
+<section><div class="wrap"><div class="section-label">Career interests</div><h2 class="section-title">Entry-level opportunities</h2><div class="roles"><span class="role">Junior PHP Developer</span><span class="role">Junior Web Developer</span><span class="role">Frontend Developer · Fresher</span><span class="role">Junior Software Developer</span><span class="role">Web Development Trainee</span><span class="role">PHP Developer Intern</span></div></div></section>
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="section-label">Get in touch</div><h2 class="section-title">Let’s build something meaningful</h2><p>Open to suitable fresher and entry-level opportunities.</p><p>Jetpur, Gujarat · Gujarati, Hindi, English (Basic)</p></div><div><a class="btn" href="mailto:parmardipti435@gmail.com">Email me</a><p>parmardipti435@gmail.com<br>6353721916</p></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Dipti Parmar</span><span>Professional portfolio</span></div></footer>
+</body></html>
